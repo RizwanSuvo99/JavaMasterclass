@@ -1,28 +1,14 @@
 public class Main {
     public static void main(String[] args) {
-        Animal animal = new Animal("Generic Animal", "Huge",400);
-        doAnimalStuff(animal, "slow");
+        Employee tim = new Employee("Tim","11/11/1985","01/01/2020");
+        System.out.println(tim);
+        System.out.println("Age: " + tim.getAge());
+        System.out.println("Pay: " + tim.collectPay());
 
-        Dog dog = new Dog();
-        doAnimalStuff(dog, "fast");
+        Employee joe = new Employee("Joe","11/11/1990","03/03/2020");
+        System.out.println(joe);
+        System.out.println("Age: " + tim.getAge());
+        System.out.println("Pay: " + tim.collectPay());
 
-        Dog yorkie = new Dog("Yorkie",15);
-        doAnimalStuff(yorkie,"fast");
-
-        Dog retriever = new Dog("Labrador Retriever",65,"Floppy","Swimmer");
-        doAnimalStuff(retriever,"slow");
-
-        Dog wolf = new Dog("Wolf", 40);
-        doAnimalStuff(wolf,"slow");
-
-        Fish goldie = new Fish("Goldfish",0.25,2,3);
-        doAnimalStuff(goldie, "fast");
-    }
-
-    public static void doAnimalStuff(Animal animal, String speed){
-        animal.makeNoise();
-        animal.move(speed);
-        System.out.println(animal);
-        System.out.println("_____________");
     }
 }
