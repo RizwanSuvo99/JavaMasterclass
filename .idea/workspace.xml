@@ -5,12 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="47a3008a-6837-43e9-9486-28bd8cd9d65c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/Employee.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/HourlyEmployee.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SalariedEmployee.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Worker.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SalariedEmployee.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SalariedEmployee.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -115,7 +112,8 @@
       <workItem from="1765168603073" duration="6082000" />
       <workItem from="1765971348635" duration="1806000" />
       <workItem from="1766309356116" duration="8524000" />
-      <workItem from="1766382122302" duration="14427000" />
+      <workItem from="1766382122302" duration="15184000" />
+      <workItem from="1766484890680" duration="1416000" />
     </task>
     <servers />
   </component>

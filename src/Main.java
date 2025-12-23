@@ -10,5 +10,12 @@ public class Main {
         System.out.println("Age: " + tim.getAge());
         System.out.println("Pay: " + tim.collectPay());
 
+        SalariedEmployee joeSalaried = new SalariedEmployee("Joe Salaried","11/11/1990","03/03/2020",35000);
+        System.out.println(joeSalaried);
+        System.out.println("Joe Salaried Paycheck = $" + joeSalaried.collectPay());
+        joeSalaried.retire();
+        System.out.println("Joe Salaried Pension check = $" + joeSalaried.collectPay());
+
+
     }
 }
